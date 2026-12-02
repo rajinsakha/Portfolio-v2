@@ -55,6 +55,7 @@ import vaanyardAboutImage from "@/assets/images/vaanyard-about.webp";
 import fiveOneImage from "@/assets/images/fiveone.webp";
 import fiveOneRoundsImage from "@/assets/images/fiveone-rounds.webp";
 import fiveOneWildcardImage from "@/assets/images/fiveone-wildcard.webp";
+import fiveOneVibeImage from "@/assets/images/fiveone-vibe.webp";
 
 import drixWallsImage from "@/assets/images/drixwalls.webp";
 import drixWallsDashboardImage from "@/assets/images/drixwalls-dashboard.webp";
@@ -119,6 +120,7 @@ export {
   fiveOneImage,
   fiveOneRoundsImage,
   fiveOneWildcardImage,
+  fiveOneVibeImage,
   vaanyardImage,
   vaanyardCollectionImage,
   vaanyardProductImage,

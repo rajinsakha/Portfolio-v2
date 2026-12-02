@@ -49,6 +49,7 @@ import {
   fiveOneImage,
   fiveOneRoundsImage,
   fiveOneWildcardImage,
+  fiveOneVibeImage,
   vaanyardImage,
   vaanyardCollectionImage,
   vaanyardProductImage,
@@ -483,12 +484,17 @@ export const projects: Project[] = [
       {
         url: fiveOneRoundsImage.src,
         caption:
-          "The four rounds of a match, shown with real in-app chat screens from the iOS client.",
+          "The four rounds of a match, each shown with its in-app chat screen.",
       },
       {
         url: fiveOneWildcardImage.src,
         caption:
           "Wildcard mechanics — skipping into a semi-final, and trading 100 wildcards for a Super Wildcard.",
+      },
+      {
+        url: fiveOneVibeImage.src,
+        caption:
+          "Vibe Match, the newer game mode — a question card, anonymous answer cards, and her favourite takes the round.",
       },
     ],
   },
