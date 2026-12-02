@@ -9,9 +9,8 @@ export default function CTA() {
   return (
     <section className="py-16 md:py-24">
       <div className="container">
-        {/* Inverted block: the one solid, high-contrast panel on the page, so
-            the closing ask stands apart from the card-and-border sections
-            above it. */}
+        {/* Follows the theme. Light: a step darker than the page. Dark: a step
+            lighter. A border keeps the edge visible in both. */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -25,7 +24,7 @@ export default function CTA() {
             el.style.setProperty("--mx", `${e.clientX - rect.left}px`);
             el.style.setProperty("--my", `${e.clientY - rect.top}px`);
           }}
-          className="group/cta relative isolate overflow-hidden rounded-2xl bg-foreground px-6 py-14 text-background md:px-14 md:py-20 [--mx:75%] [--my:25%]"
+          className="group/cta relative isolate overflow-hidden rounded-2xl border border-border bg-muted px-6 py-14 text-foreground dark:bg-card md:px-14 md:py-20 [--mx:75%] [--my:25%]"
         >
           {/* Hover spotlight: a primary-colour glow follows the cursor, and a
               dot grid is revealed only inside it. Fine pointers only; on touch
@@ -35,7 +34,7 @@ export default function CTA() {
             className="pointer-events-none absolute inset-0 -z-10 opacity-0 transition-opacity duration-500 group-hover/cta:opacity-100"
             style={{
               background:
-                "radial-gradient(420px circle at var(--mx) var(--my), color-mix(in oklch, var(--primary) 38%, transparent), transparent 65%)",
+                "radial-gradient(420px circle at var(--mx) var(--my), color-mix(in oklch, var(--primary) 22%, transparent), transparent 65%)",
             }}
           />
           <div
@@ -43,7 +42,7 @@ export default function CTA() {
             className="pointer-events-none absolute inset-0 -z-10 opacity-0 transition-opacity duration-500 group-hover/cta:opacity-100"
             style={{
               backgroundImage:
-                "radial-gradient(circle, color-mix(in oklch, var(--background) 55%, transparent) 1px, transparent 1px)",
+                "radial-gradient(circle, color-mix(in oklch, var(--foreground) 35%, transparent) 1px, transparent 1px)",
               backgroundSize: "22px 22px",
               maskImage:
                 "radial-gradient(260px circle at var(--mx) var(--my), #000, transparent 70%)",
@@ -58,7 +57,7 @@ export default function CTA() {
             </h2>
 
             <div>
-              <p className="max-w-md text-base text-background/70 md:text-lg">
+              <p className="max-w-md text-base text-muted-foreground md:text-lg">
                 I take on freelance projects, remote or in person, from clients
                 in Nepal and worldwide &mdash; web, mobile and the backend
                 behind them. Tell me what you&apos;re building.
@@ -68,7 +67,7 @@ export default function CTA() {
                 <Button
                   size="lg"
                   asChild
-                  className="group w-full bg-background text-foreground transition-[box-shadow,background-color] hover:bg-background hover:shadow-[0_0_32px_-2px_var(--primary)] focus-visible:ring-background/50 sm:w-auto"
+                  className="group w-full transition-[box-shadow,background-color] hover:shadow-[0_0_32px_-2px_var(--primary)] sm:w-auto"
                 >
                   <Link href="#contact">
                     Start a project
@@ -79,7 +78,7 @@ export default function CTA() {
                   size="lg"
                   variant="outline"
                   asChild
-                  className="w-full border-background/50 bg-transparent text-background transition-[border-color,background-color] hover:border-primary hover:bg-primary/15 hover:text-background dark:border-background/50 dark:bg-transparent dark:hover:border-primary dark:hover:bg-primary/15 focus-visible:ring-background/50 sm:w-auto"
+                  className="w-full bg-transparent transition-[border-color,background-color] hover:border-primary hover:bg-primary/10 dark:bg-transparent dark:hover:border-primary dark:hover:bg-primary/10 sm:w-auto"
                 >
                   <Link href="/projects">View My Work</Link>
                 </Button>
