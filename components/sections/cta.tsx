@@ -9,56 +9,49 @@ export default function CTA() {
   return (
     <section className="py-16 md:py-24">
       <div className="container">
+        {/* Inverted block: the one solid, high-contrast panel on the page, so
+            the closing ask stands apart from the card-and-border sections
+            above it. */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="relative overflow-hidden rounded-3xl border border-border/60 bg-card px-6 py-16 text-center md:px-12 md:py-20"
+          className="relative isolate overflow-hidden rounded-2xl bg-foreground px-6 py-14 text-background md:px-14 md:py-20"
         >
-          {/* Decorative dot texture */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 -z-10"
-          >
-            <div
-              className="absolute inset-0 opacity-[0.15]"
-              style={{
-                backgroundImage:
-                  "radial-gradient(circle, var(--muted-foreground) 1px, transparent 1px)",
-                backgroundSize: "28px 28px",
-                maskImage:
-                  "radial-gradient(ellipse 60% 60% at 50% 0%, #000 30%, transparent 75%)",
-                WebkitMaskImage:
-                  "radial-gradient(ellipse 60% 60% at 50% 0%, #000 30%, transparent 75%)",
-              }}
-            />
-          </div>
+          <div className="grid gap-10 lg:grid-cols-[1.35fr_1fr] lg:items-end lg:gap-16">
+            <h2 className="font-display max-w-2xl text-5xl font-normal leading-[1.05] tracking-tight text-balance md:text-7xl">
+              Have a product to build or a team to extend?
+            </h2>
 
-          <h2 className="font-display mx-auto max-w-2xl text-4xl font-normal tracking-tight text-balance md:text-6xl">
-            Have a product to build or a team to extend?
-          </h2>
-          <p className="mx-auto mt-5 max-w-xl text-base text-muted-foreground md:text-lg">
-            I take on freelance projects, remote or in person, from clients in Nepal and worldwide &mdash; web,
-            mobile and the backend behind them. Tell me what you&apos;re
-            building.
-          </p>
+            <div>
+              <p className="max-w-md text-base text-background/70 md:text-lg">
+                I take on freelance projects, remote or in person, from clients
+                in Nepal and worldwide &mdash; web, mobile and the backend
+                behind them. Tell me what you&apos;re building.
+              </p>
 
-          <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Button size="lg" asChild className="group w-full sm:w-auto">
-              <Link href="#contact">
-                Start a project
-                <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </Link>
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              asChild
-              className="w-full sm:w-auto"
-            >
-              <Link href="/projects">View My Work</Link>
-            </Button>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <Button
+                  size="lg"
+                  asChild
+                  className="group w-full bg-background text-foreground hover:bg-background/90 focus-visible:ring-background/50 sm:w-auto"
+                >
+                  <Link href="#contact">
+                    Start a project
+                    <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  </Link>
+                </Button>
+                <Button
+                  size="lg"
+                  variant="outline"
+                  asChild
+                  className="w-full border-background/50 bg-transparent text-background hover:bg-background/10 hover:text-background dark:border-background/50 dark:bg-transparent dark:hover:bg-background/10 focus-visible:ring-background/50 sm:w-auto"
+                >
+                  <Link href="/projects">View My Work</Link>
+                </Button>
+              </div>
+            </div>
           </div>
         </motion.div>
       </div>
