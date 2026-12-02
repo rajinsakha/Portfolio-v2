@@ -27,12 +27,6 @@ export default function DottedBackground({ className }: DottedBackgroundProps) {
         aria-hidden="true"
         className="hero-edge-fade pointer-events-none absolute inset-0 -z-10"
       />
-      <div
-        aria-hidden="true"
-        // Red wash reads as a dirty pink cast on the light background, so it
-        // only shows in the dark theme.
-        className="pointer-events-none absolute top-0 -z-10 hidden h-[50vh] w-full bg-gradient-to-b from-primary/5 to-transparent dark:block"
-      />
     </>
   );
 }

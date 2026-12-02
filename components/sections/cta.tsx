@@ -16,12 +16,11 @@ export default function CTA() {
           transition={{ duration: 0.5 }}
           className="relative overflow-hidden rounded-3xl border border-border/60 bg-card px-6 py-16 text-center md:px-12 md:py-20"
         >
-          {/* Decorative glow + dot texture */}
+          {/* Decorative dot texture */}
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 -z-10"
           >
-            <div className="absolute left-1/2 top-0 h-64 w-[36rem] max-w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/20 blur-3xl" />
             <div
               className="absolute inset-0 opacity-[0.15]"
               style={{
@@ -36,7 +35,7 @@ export default function CTA() {
             />
           </div>
 
-          <h2 className="font-display mx-auto max-w-2xl text-4xl font-normal tracking-tight md:text-6xl">
+          <h2 className="font-display mx-auto max-w-2xl text-4xl font-normal tracking-tight text-balance md:text-6xl">
             Have a product to build or a team to extend?
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-base text-muted-foreground md:text-lg">

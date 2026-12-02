@@ -40,14 +40,13 @@ export default function About({ careerLength }: { careerLength: string }) {
             transition={{ duration: 0.5 }}
             className="flex flex-col justify-center"
           >
-            <h3 className="font-display text-3xl font-normal mb-4">
+            <h3 className="font-display text-3xl font-normal mb-4 text-balance">
               Full-stack developer who owns features from schema to UI
             </h3>
 
             <div className="space-y-4 text-muted-foreground">
               <p className="text-sm sm:text-base ">
-                I&apos;m Rajin Sakha, a full-stack developer who builds products
-                from the interface down to the database. I work across React, Next.js and React Native on the frontend, and NestJS, PostgreSQL, Redis, background job queues and Docker on the backend.
+                I work across React, Next.js and React Native on the frontend, and NestJS, PostgreSQL, Redis, background job queues and Docker on the backend.
               </p>
               <p className="text-sm sm:text-base ">
                 I started as a frontend developer {careerLength} ago and have
